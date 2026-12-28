@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCS3320 - My Tiny Webserver 25/26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <h1>Welcome to our course <span class="blue-text">Computer Networks</span></h1>
+            <p class="subtitle">This is a tiny webserver</p>
+        </header>
+
+        <nav class="nav-box">
+            <a href="/register.html" class="nav-link">Register</a>
+            <a href="/login.html" class="nav-link">Login</a>
+            <a href="/ar" class="nav-link">العربية</a>
+            <a href="https://www.w3schools.com/python/python_strings.asp" class="nav-link" target="_blank">
+                Python Strings Tutorial
+            </a>
+        </nav>
+
+        <div class="box cache-box">
+            <h2>RFC 2616 - Cache Related Terms</h2>
+            <div class="cache-content">
+                <p><strong>1. HTTP Caching:</strong> A system where caches store cacheable responses and reuse them later, relying on freshness (expiration) and validation to cut round-trips and data transfer.</p>
+                <p><strong>2. Conditional GET:</strong>A GET request that includes validators like If-Modified-Since or If-None-Match so the server transfers the entity only if certain conditions hold, reducing bandwidth.</p>
+                <p><strong>3. Last-Modified:</strong>A response header that gives the date and time when the origin server believes the resource was last changed. It can be used as a validator for efficient cache revalidation.</p>
+                <p><strong>4. If-Modified-Since:</strong>A request header that makes GET conditional: the server sends the resource only if it changed after the given date; otherwise it returns 304 Not Modified without a body.</p>
+                <p><strong>5. 304 Not Modified:</strong>A status code sent in response to a conditional request when the resource has not changed, telling the client to reuse its cached copy.</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>ENCS3320 - Computer Networks Project | Birzeit University | 2025/2026</p>
+        </footer>
+
+    </div>
+</body>
+
+</html>

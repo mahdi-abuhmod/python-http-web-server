@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - ENCS3320</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <div class="form-box">
+            <h2>Create Account</h2>
+
+            <form action="/register" method="POST">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required placeholder="Choose a username">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Choose a password">
+                </div>
+
+                <button type="submit" class="form-button">Register</button>
+            </form>
+
+            <div class="form-link">
+                <p>Already have an account? <a href="/login.html">Login here</a></p>
+                <p><a href="/en">Back to Home</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

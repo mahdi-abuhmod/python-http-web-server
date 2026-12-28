@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCS3320 - خادم الويب الصغير 25/26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <h1>مرحباً بكم في مادة <span class="blue-text">شبكات الحاسوب</span></h1>
+            <p class="subtitle">هذا خادم ويب صغير</p>
+        </header>
+
+        <nav class="nav-box">
+            <a href="/register.html" class="nav-link">تسجيل</a>
+            <a href="/login.html" class="nav-link">دخول</a>
+            <a href="/en" class="nav-link">English</a>
+            <a href="https://www.w3schools.com/python/python_strings.asp" class="nav-link" target="_blank">
+                درس سلاسل بايثون
+            </a>
+        </nav>
+
+        <div class="box cache-box">
+            <h2>RFC 2616 - مصطلحات التخزين المؤقت</h2>
+            <div class="cache-content">
+                <p><strong>1. HTTP Caching:</strong>ام تقوم فيه الذاكرات المؤقتة(Caches) بتخزين الاستجابات القابلة للتخزين وإعادة استخدامها لاحقًا، بالاعتماد على مبدأ الحداثة (انتهاء الصلاحية) والتحقق (Validation)، وذلك لتقليل عدد مرات الاتصال بالخادم وتقليل حجم البيانات المنقولة. </p>
+                <p><strong>2. Conditional GET:</strong>هو طلب GET يتضمن مُتحقِّقات (Validators) مثل If-Modified-Since أو If-None-Match، بحيث يقوم الخادم بإرسال المورد فقط إذا تحققت شروط معينة، مما يقلل استهلاك عرض النطاق (Bandwidth). </p>
+                <p><strong>3. Last-Modified:</strong>رويسة (Header) في الاستجابة تُعطي التاريخ والوقت اللذين يعتقد الخادم الأصلي أن المورد تغيّر فيهما آخر مرة. يمكن استخدامها كمُتحقِّق (Validator) لإعادة التحقق بكفاءة من نسخة المورد المخزنة مؤقتًا. </p>
+                <p><strong>4. If-Modified-Since:</strong>ترويسة في الطلب تجعل طلب GET مشروطًا: يرسل الخادم المورد فقط إذا كان قد تغيّر بعد التاريخ المحدد. وإذا لم يتغيّر، يعيد الخادم حالة 304 Not Modified بدون جسم (Body). </p>
+                <p><strong>5. 304 Not Modified:</strong>رمز حالة (Status Code) يُرسل ردًا على طلب مشروط عندما لا يكون المورد قد تغيّر، ويخبر العميل أن يستخدم النسخة المخزنة لديه في الذاكرة المؤقتة بدل تنزيلها من جديد. </p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>ENCS3320 - مشروع شبكات الحاسوب | جامعة بيرزيت | 2025/2026</p>
+        </footer>
+
+    </div>
+</body>
+
+</html>
